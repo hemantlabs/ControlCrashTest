@@ -1,0 +1,16 @@
+# Keep local inputs, reports and configuration out of commits.
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.pdf
+*.zip
+.env*
+data/
+reports/
+node_modules/
+.DS_Store
+Thumbs.db
+*.json
+*.txt
